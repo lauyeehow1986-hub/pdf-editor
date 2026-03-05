@@ -1,0 +1,12 @@
+name: pdf_editor_v12
+title: pdf_editor_v12
+username: lauyh-901385432
+account: lauyh-901385432
+server: connect.posit.cloud
+hostUrl: https://api.connect.posit.cloud/v1
+appId: 019c11ca-4d92-a595-b4f8-cd0fbcff2d0a
+bundleId:
+url: https://connect.posit.cloud/lauyh-901385432/content/019c11ca-4d92-a595-b4f8-cd0fbcff2d0a
+version: 1
+asMultiple: FALSE
+asStatic: FALSE

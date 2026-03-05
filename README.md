@@ -1,4 +1,4 @@
-# PDF Editor Pro v12 - Posit Connect Cloud Compatible
+# PDF Editor Pro v1 - Posit Connect Cloud Compatible
 
 ## ⚠️ IMPORTANT: Cloud Compatibility
 
